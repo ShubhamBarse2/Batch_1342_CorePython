@@ -1,0 +1,169 @@
+
+
+ref code : Encapsulation : 
+
+
+without Encapsulation : 
+
+class Bank():
+
+  def  __init__(self):
+    self.name = "ram"
+    self.balance = 7000
+
+  def info(self):
+    print("Acc HOLDER Name --> ",self.name)
+    print("Acc balance --> ",self.balance)  
+
+
+a = Bank()
+a.balance = 120  # There is no protection for the data.
+a.info()
+
+
+with encapsulation :   --> We can restrict direct access and provide controlled methods.
+
+firstly make variable private : using double underscore __. 
+
+
+class Bank():
+
+  def  __init__(self):
+    self.name = "ram"
+    self.__balance = 7000
+
+a = Bank()
+# a.balance = 120
+print(a.name)
+print(a.__balance)
+
+# a.__balance = 77777
+
+# print(a.__balance)
+
+ 
+Imp note  --> Because Python internally changes the attribute name through name mangling.
+
+Internally becomes: --> self._Employee__salary  --> You can technically access it using the mangled name  --> print(a._Bank__balance)
+
+print(a._Bank__balance)   using this we can access 
+
+note --> Remember: Python's private members are not absolutely inaccessible. Double underscore mainly provides name mangling, not strict security.
+
+
+Access Modifiers in Python
+Python uses naming conventions to indicate different levels of access.
+
+There are three commonly taught access levels:
+1. Public   --> A public variable or method can be accessed from anywhere.
+2. Protected  --> A protected member is indicated by a single underscore _.  It is intended for use inside the class and its subclasses.
+3. Private  --> A private member is indicated by a double underscore __. Python uses name mangling to make accidental direct access more difficult.
+
+
+
+Getter: A method used to retrieve private data.
+Setter: A method used to modify private data.
+
+
+
+using getter & setter : 
+
+
+class Bank():
+
+  def  __init__(self,name,balance):
+    self.name = name
+    self.__balance = balance
+
+
+  def get_balance(self):
+    return self.__balance 
+
+  def set_balance(self,amount):
+    if amount > 0:
+      self.__balance = amount 
+    else:
+      print("Invalid balance ")
+
+a = Bank("Ram",5000)
+
+print(a.get_balance())
+a.set_balance(-500)
+print(a.get_balance())
+
+
+
+
+with real approach : 
+
+
+
+
+class Bank():
+
+    def __init__(self,acc_holder_name ,balance):
+        self.name = acc_holder_name
+        self.__balance = balance
+        
+    def get_balance(self):
+       print("Available Balance --> ",self.__balance)
+
+    def withdraw(self, amount):
+        if amount < 0  :
+           print("pass valid amount ")
+        elif amount <= self.__balance:
+            self.__balance -= amount
+            print("withdraw seccessfully ... !")
+        else:
+            print("insufficient balance ")
+  
+
+
+bank = Bank("prakash",10000)
+
+bank.get_balance()
+bank.withdraw(1200)
+bank.get_balance()
+
+
+
+using Annotation : 
+
+Property Decorator in Python
+Python also provides the @property decorator.  
+It allows us to access a method like an attribute
+
+
+obj.get_salary()   --> obj.salary
+
+
+ref code : 
+
+
+class Bank():
+
+    def __init__(self,acc_holder_name ,balance):
+        self.name = acc_holder_name
+        self.__balance = balance
+
+    @property   
+    def get_balance(self):
+       print("Available Balance --> ",self.__balance)
+
+    @get_balance.setter
+    def withdraw(self, amount):
+        if amount < 0  :
+           print("pass valid amount ")
+        elif amount <= self.__balance:
+            self.__balance -= amount
+            print("withdraw seccessfully ... !")
+        else:
+            print("insufficient balance ")
+
+bank = Bank("prakash",10000)
+
+bank.get_balance
+bank.withdraw = 7000
+bank.get_balance
+
+
