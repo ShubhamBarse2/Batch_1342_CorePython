@@ -1,0 +1,192 @@
+ref code Inheritance : 
+
+# class Parent():
+#     pass 
+
+
+# class Child(Parent):
+#      pass
+
+
+
+# class Father():
+#     def house(self):
+#         print("Father house method")
+
+# class Son(Father):
+
+#     def bike(self):
+#         print("Son --> Bike ")
+
+# s = Son()
+# s.house()
+# s.bike()
+
+
+
+# class Bank():
+#     def insurance(self):
+#         print("bank insurance details  Bank ROI --> ")
+
+# class Sbi(Bank):
+
+#     def loan(self):
+#         print("Loan logic ")
+
+
+
+# sbi = Sbi()
+# sbi.insurance()
+# sbi.loan()
+
+
+
+# class Animal():
+#     def eating(self):
+#         print("Animal is eating ")
+
+#     def sleeping(self):
+#         print("Animal sleeping")
+
+
+# class Dog(Animal):
+#     def sound(self):
+#         print("Dog is Barking ")            
+
+
+
+# class Cat(Animal):
+#     def sound(self):
+#         print("cat --> meow ")
+
+
+
+# d = Dog()
+# d.eating()
+# d.sleeping()
+# d.sound()
+
+# c = Cat()
+# c.eating()
+# c.sleeping()
+# c.sound()
+
+
+
+# class Meta():
+#     def login(self):
+#         print("login logic")
+
+
+# class Fb(Meta):
+#     def post(self):
+#         print("post ")
+
+
+# class Insta(Meta):
+#     def reel(self):
+#         print("Reels scroll down")
+
+
+# class  Whatsapp(Meta):
+#      def chat(self):
+#          print("Chatting with GF ")         
+
+
+# fb = Fb()
+# fb.login()
+# fb.post()
+
+# print("-------------------------")
+
+# insta = Insta()
+# insta.login()
+# insta.reel()
+
+# print("-------------------------------")
+
+# d = Whatsapp()
+# d.login()
+# d.chat()
+
+
+
+
+# class Father():
+#       def leadership(self):
+#             print("Quality as -->> Leadership ")
+
+
+# class Mother():
+#       def cooking(self):
+#             print("Mother Cooking style ")
+
+
+
+# class Son(Father,Mother):
+#       def sport(self):
+#         print(" Sports --> Cricket ")
+             
+
+
+# s = Son()
+# s.leadership()
+# s.cooking()
+# s.sport()
+
+# class Father():
+#       def cooking(self):
+#             print("Father --> Non veg ")
+
+# class Mother():
+#       def cooking(self):
+#             print("Mother --> Veg ")
+
+
+
+# class Son(Mother,Father):
+#      pass
+             
+# s = Son()
+# s.cooking()
+
+
+## Related Constructor 
+
+# class Demo():
+
+#      def __init__(self,name,city):
+#           self.name = name
+#           self.city = city
+#           print("Cosntr of Parent --> ",name,city )
+
+
+# class Day(Demo):
+
+#      def __init__(self): 
+#         super().__init__("Ritesh","pune")
+#         print("Cosntr of Chlid ")
+         
+    
+# d = Day()
+
+
+
+# class Demo():
+
+#      def __init__(self,name,city):
+#           self.name = name
+#           self.city = city
+#           print("Cosntr of Parent --> ",name,city )
+
+
+# class Day(Demo):
+
+#      def __init__(self,name,city): 
+#         super().__init__(name,city)
+#         print("Name --> ",name,"City --> ",city)
+         
+    
+# d = Day("Praful","goa")
+
+                 
