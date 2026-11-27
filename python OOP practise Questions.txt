@@ -1,0 +1,105 @@
+
+Practise Questions on OOP : include all OOP 
+
+1. Student Management System
+Create a Student class with:
+- Instance variables: name, roll_no, marks.
+- Create a constructor to initialize student details.
+- Create a method display_details() to display student information.
+- Create three student objects and display their details.
+
+
+2. Bank Account – Encapsulation
+Create a BankAccount class with:
+- Private variable __balance.
+- Constructor to initialize account holder name and balance.
+- Create deposit() method to add money.
+- Create withdraw() method to withdraw money.
+- Create display_balance() method.
+- Do not allow withdrawal if the amount exceeds the available balance.
+
+
+3. Employee Salary – Inheritance
+Create a parent class Employee with:
+- Variables: name, employee_id, salary.
+- Method display_employee().
+Create a child class Manager with:
+- Additional variable department.
+- Method display_manager().
+Use inheritance to access the parent class properties and methods.
+
+
+4. Payment System – Polymorphism
+Create three classes:
+- CreditCard
+- UPI
+- NetBanking
+Each class should have a method called payment().
+
+Implement the method differently in each class to display the respective payment method.
+
+Call the same method using different objects.
+
+
+5. Vehicle Management – Method Overriding
+Create a parent class Vehicle with a method start().
+
+Create three child classes:
+- Car
+- Bike
+- Bus
+Override the start() method in each child class with different messages.
+Create objects and call the methods.
+
+
+6. Shape Calculator – Abstraction
+Create an abstract class Shape using the ABC module.
+
+Requirements:
+- Create an abstract method calculate_area().
+- Create a child class Rectangle.
+- Create a child class Circle.
+- Implement calculate_area() differently in both child classes.
+- Create objects and calculate their areas.
+
+
+7. Library Management – Constructor and Methods
+Create a Book class with:
+- Instance variables: book_name, author, price.
+- Constructor to initialize book details.
+- Method display_book().
+- Method apply_discount(discount) to reduce the book price.
+Create three book objects and demonstrate all methods.
+
+
+8. Hospital Management – Multilevel Inheritance
+Create three classes:
+- Person: Store name and age.
+- Doctor: Inherit from Person and add specialization.
+- Surgeon: Inherit from Doctor and add operation experience.
+Display all information using methods.
+
+
+9. Employee Access – Encapsulation and Inheritance
+Create a parent class Employee with:
+- Private variable __salary.
+- Constructor to initialize employee details.
+- Method get_salary() to access salary.
+- Method set_salary() to update salary with validation.
+Create a child class Developer that inherits from Employee and adds a programming language variable.
+Display developer information and salary.
+
+
+
+10. Food Ordering System – All-in-One OOP
+Create an abstract class FoodOrder.
+
+Requirements:
+1. Create an abstract method calculate_bill().
+2. Create a child class PizzaOrder.
+3. Create a child class BurgerOrder.
+4. Use constructors to initialize food quantity and price.
+5. Implement calculate_bill() differently in both child classes.
+6. Use encapsulation for the order quantity.
+7. Create objects for both food types.
+8. Display the final bill.
