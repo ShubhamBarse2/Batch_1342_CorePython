@@ -1,0 +1,111 @@
+mini projects base Questions : 
+
+1. Student Management System
+Create a student management application.
+
+Requirements:
+- Create a Student class.
+- Store student ID, name, age and marks.
+- Add new students.
+- Display all students.
+- Search students by ID.
+- Find the student with the highest marks.
+- Calculate the average marks.
+Data types: List, Dictionary.
+
+
+2. Bank Management System
+Create a simple banking application.
+
+Requirements:
+- Create an Account class.
+- Create an account with account number, name and balance.
+- Deposit money.
+- Withdraw money.
+- Check balance.
+- Display transaction history.
+- Prevent withdrawal if the balance is insufficient.
+Data types: List, Dictionary, Tuple.
+3. Library Management System
+Requirements:
+- Create a Book class.
+- Add new books.
+- Display available books.
+- Issue a book.
+- Return a book.
+- Search books by author or title.
+- Count available and issued books.
+Data types: List, Set, Dictionary.
+4. Employee Management System
+Requirements:
+- Create an Employee class.
+- Store employee ID, name, department and salary.
+- Add employees.
+- Search employees by ID.
+- Display employees department-wise.
+- Find the highest-paid employee.
+- Calculate average salary.
+Data types: List, Dictionary.
+5. Shopping Cart Application
+Requirements:
+- Create a Product class.
+- Create a ShoppingCart class.
+- Add products to the cart.
+- Remove products.
+- Update product quantities.
+- Calculate total bill.
+- Apply a 10% discount if the bill exceeds ₹5,000.
+- Generate the final invoice.
+Data types: List, Dictionary, Tuple.
+6. Hospital Management System
+Requirements:
+- Create a Patient class.
+- Store patient ID, name, age and disease.
+- Register new patients.
+- Search patients by ID.
+- Display patients by disease.
+- Create a doctor class.
+- Assign doctors to patients.
+Data types: List, Dictionary, Set.
+7. Movie Ticket Booking System
+Requirements:
+- Create a Movie class.
+- Store movie name, available seats and ticket price.
+- Display available seats.
+- Book tickets.
+- Cancel tickets.
+- Calculate total ticket price.
+- Prevent booking if seats are unavailable.
+Data types: List, Dictionary, Set.
+8. Online Examination System
+Requirements:
+- Create a Question class.
+- Store questions and options.
+- Create a Student class.
+- Display questions.
+- Accept student answers.
+- Calculate the final score.
+- Display correct and incorrect answers.
+- Generate the result.
+Data types: List, Tuple, Dictionary.
+9. Contact Book Application
+Requirements:
+- Create a Contact class.
+- Add contact details.
+- Update contact details.
+- Delete contacts.
+- Search contacts by name.
+- Display all contacts.
+- Prevent duplicate mobile numbers.
+Data types: List, Dictionary, Set.
+
+10. Restaurant Billing System
+Requirements:
+- Create a Menu class.
+- Store food items and prices.
+- Display the menu.
+- Accept customer orders.
+- Calculate total bill.
+- Apply GST.
+- Generate the final bill.
+Data types: Dictionary, List, Tuple.
