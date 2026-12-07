@@ -1,0 +1,74 @@
+
+# without multithreading
+
+# def task1():
+#     for i in range(6):
+#      print("Task 1 :",i)
+
+# def task2():
+#    for i in range(6):
+#         print("Task 2 :",i)    
+
+# def main():
+#    print("program Completed ... ! ")
+
+# task1()
+# task2()   
+# main()     
+
+
+
+# import time
+# import threading
+
+
+# def task1():
+#     for i in range(6):
+#      print("Task 1 :",i)
+#      time.sleep(1)
+
+# def task2():
+#    for i in range(6):
+#         print("Task 2 :",i) 
+#         time.sleep(1)   
+
+# def main():
+#    print("program Completed ... ! ")
+
+# # task1()
+# # task2()   
+# # main()  
+
+# t1 = threading.Thread(target= task1)
+# t2 = threading.Thread(target= task2)
+
+# t1.start()
+# t2.start()
+
+# t1.join()
+# t2.join()
+
+# main()
+
+import threading
+import time
+
+class Demo:
+
+    def m1(self):
+        for i in range(6):
+            print("m1 :",i)
+            time.sleep(1)
+
+
+    def m2(self):
+            for i in range(6):
+                print("m2 :",i)     
+                time.sleep(1)   
+
+d = Demo()
+t1 = threading.Thread(target= d.m1)
+t2 = threading.Thread(target= d.m2)
+
+t1.start()
+t2.start()
