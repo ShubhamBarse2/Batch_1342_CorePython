@@ -1,0 +1,42 @@
+steps : 
+
+pip install mysql-connector-python
+pip show mysql-connector-python
+
+import project like as MySQL connector(provide db info)
+used cursor() for interacting with table  
+used execute method & pass here info abt query & data 
+commit 
+close all Connections 
+
+
+ref code : 
+
+
+
+import mysql.connector
+
+con = mysql.connector.Connect(
+  host = "localhost",
+  username = "root",
+  password = "root",
+  database = "batch1342"
+ )
+
+cur = con.cursor()
+query = "insert into student(id,name,city,marks)values(%s,%s,%s,%s)"
+data = (3,'shyam','nsk',64)
+cur.execute(query,data)
+con.commit()
+print("Inserted ... !")
+cur.close()
+con.close()
+
+
+# if con.is_connected():
+#     print("Db Connected ... !")
+# else:
+#    print("Not Conneted ... !")    
+
+
+# dbConnectivity()
