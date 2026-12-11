@@ -1,0 +1,64 @@
+import mysql.connector
+
+class EmployeeDb_info:
+
+ con = mysql.connector.connect(
+  host = "localhost",
+  username = "root",
+  password = "root",
+  database = "batch1342"
+ )
+
+ def insertData(self):
+     cur =  self.con.cursor()
+     cur.execute("insert into employee(empid,name,salary,dept)values(%s,%s,%s,%s)",(125,'ramesh','3LPA','ML'))
+     self.con.commit()
+     print("inserted ... !")
+     cur.close()
+     self.con.close()
+
+ def deleteData(self):
+     cur =  self.con.cursor()
+     cur.execute("delete from employee where empid = %s",(124,))
+     self.con.commit()
+     print("deleted ... !")
+     cur.close()
+     self.con.close()    
+
+ def updateData(self):
+     cur =  self.con.cursor()
+     cur.execute("update employee set salary =%s, dept=%s  where empid = %s",('14LPA','Gen AI',124))
+     self.con.commit()
+     print("updated ... !")
+     cur.close()
+     self.con.close()  
+ 
+ def getAllData(self):
+       cur =  self.con.cursor()
+       cur.execute("select * from employee")
+    #    EmployeeDb_info.con.commit()
+       record = cur.fetchall()
+
+       for r in record:
+          print(r)        
+
+       cur.close()
+       self.con.close() 
+
+ def getSingleData(self):
+         cur =  self.con.cursor()
+         cur.execute("select * from employee where empid = %s",(123,))
+      #    EmployeeDb_info.con.commit()
+         data =  cur.fetchone()
+         print(data)
+         cur.close()
+         self.con.close() 
+        
+
+emp = EmployeeDb_info()
+# emp.insertData()
+# emp.deleteData()  
+# emp.updateData()
+# emp.getAllData()
+emp.getSingleData()
+
