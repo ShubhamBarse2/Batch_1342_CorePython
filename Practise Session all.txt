@@ -1,0 +1,118 @@
+Practise Session : 
+
+1. List – Remove Duplicate Elements
+Write a Python program to remove duplicate elements from a list without using set().
+
+Input:
+numbers = [10, 20, 10, 30, 20, 40, 50]
+
+Expected Output:
+[10, 20, 30, 40, 50]
+
+
+2. List – Find Second Largest Number
+Write a program to find the second-largest number from a list without using the sort() method.
+
+Input:
+numbers = [10, 50, 30, 80, 60, 80]
+
+
+Expected Output:
+Second Largest: 60
+
+
+3. Set – Common Elements
+Write a program to find common elements between two sets.
+
+Input:
+set1 = {10, 20, 30, 40, 50}set2 = {30, 40, 50, 60, 70}
+
+
+Expected Output:
+{30, 40, 50}
+
+
+4. Set – Unique Elements
+Write a program to find elements that are present in the first set but not in the second set.
+
+Input:
+set1 = {1, 2, 3, 4, 5}set2 = {3, 4, 5, 6, 7}
+
+
+Expected Output:
+{1, 2}
+
+
+5. Tuple – Find Maximum and Minimum
+Write a program to find the maximum and minimum values from a tuple without using max() and min().
+
+Input:
+numbers = (45, 12, 78, 23, 90, 5)
+
+
+Expected Output:
+Maximum: 90
+Minimum: 5
+
+
+6. Dictionary – Student Marks
+Create a dictionary containing student names and their marks.
+
+Write a program to:
+- Display all student names and marks.
+- Find the student who scored the highest marks.
+- Calculate the average marks.
+- Display students who scored more than 60.
+Input:
+students = {    "Rahul": 75,    "Amit": 45,    "Sneha": 90,    "Priya": 65,    "Rohit": 55}
+
+
+7. Dictionary – Character Frequency
+Write a Python program to count the frequency of each character in a given string and store the result in a dictionary.
+
+Input:
+text = "programming"
+
+
+Expected Output:
+{'p': 1, 'r': 2, 'o': 1, 'g': 2,
+ 'a': 1, 'm': 2, 'i': 1, 'n': 1}
+
+
+8. Class & Object – Employee Management
+Create an Employee class with the following attributes:
+- Employee ID
+- Employee Name
+- Department
+- Salary
+Create a method display_details() to display employee information.
+
+Create at least 3 employee objects and display their details.
+9. OOP – Bank Account
+Create a BankAccount class with the following attributes:
+- Account Number
+- Account Holder Name
+- Balance
+Create the following methods:
+1. deposit() – Add money to the account.
+2. withdraw() – Withdraw money from the account.
+3. check_balance() – Display current balance.
+Condition:
+- Withdrawal should not be allowed if the balance is insufficient.
+- Deposit amount must be positive.
+- Create at least 2 objects.
+10. OOP – Library Management System
+Create a class called Library with the following attributes:
+- Book ID
+- Book Name
+- Author Name
+- Availability Status
+Create the following methods:
+1. add_book() – Add a new book.
+2. display_books() – Display all books.
+3. issue_book() – Issue a book.
+4. return_book() – Return an issued book.
+Condition:
+- A book cannot be issued if it is already issued.
+- A book cannot be returned if it is already available.
+- Use multiple objects to manage books.
